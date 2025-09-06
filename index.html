@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FreshMarket - Интернет-магазин продуктов</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4CAF50',
+                        secondary: '#36c072',
+                        dark: '#2c3e50',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for icons and minor adjustments */
+        .category-icon img {
+            max-width: 60%;
+            height: auto;
+        }
+
+        /* Hide scrollbar for category navigation */
+        .categories::-webkit-scrollbar {
+            display: none;
+        }
+
+        .categories {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed px-5">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center py-4">
+                <div class="logo mb-4 md:mb-0">
+                    <img src="./image 1.png" alt="FreshMarket Logo" class="h-8">
+                </div>
+
+                <div class="categories flex overflow-x-auto space-x-5 py-2 w-full md:w-auto">
+                    <a href="#"
+                        class="whitespace-nowrap text-gray-600 font-medium hover:text-primary transition relative pb-1 hover:after:content-[''] hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:w-full hover:after:h-0.5 hover:after:bg-primary">Продукты</a>
+                    <a href="#"
+                        class="whitespace-nowrap text-gray-600 font-medium hover:text-primary transition relative pb-1 hover:after:content-[''] hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:w-full hover:after:h-0.5 hover:after:bg-primary">Еда
+                        быстрого приготовления</a>
+                    <a href="#"
+                        class="whitespace-nowrap text-gray-600 font-medium hover:text-primary transition relative pb-1 hover:after:content-[''] hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:w-full hover:after:h-0.5 hover:after:bg-primary">Консервы</a>
+                    <a href="#"
+                        class="whitespace-nowrap text-gray-600 font-medium hover:text-primary transition relative pb-1 hover:after:content-[''] hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:w-full hover:after:h-0.5 hover:after:bg-primary">Напитки</a>
+                    <a href="#"
+                        class="whitespace-nowrap text-gray-600 font-medium hover:text-primary transition relative pb-1 hover:after:content-[''] hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:w-full hover:after:h-0.5 hover:after:bg-primary">Бытовая
+                        химия</a>
+                    <a href="#"
+                        class="whitespace-nowrap text-gray-600 font-medium hover:text-primary transition relative pb-1 hover:after:content-[''] hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:w-full hover:after:h-0.5 hover:after:bg-primary">Уход
+                        за собой</a>
+                    <a href="#"
+                        class="whitespace-nowrap text-gray-600 font-medium hover:text-primary transition relative pb-1 hover:after:content-[''] hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:w-full hover:after:h-0.5 hover:after:bg-primary">Еще</a>
+                    <span><a href="./dars.html">Cart 1</a></span>
+                </div>
+
+                <div
+                    class="cart flex items-center bg-primary text-white px-4 py-2 rounded-full font-medium mt-4 md:mt-0 cursor-pointer">
+                    <i class="fas fa-shopping-cart mr-2"></i>
+                    Корзина <span class="ml-1">2 400 г.</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-6">
+        <!-- Hero Section -->
+        <section
+            class="hero bg-gradient-to-r from-black to-gray-800 text-white p-12 rounded-xl mb-8 relative overflow-hidden">
+            <div class="hero-content max-w-2xl relative z-10">
+                <h1 class="text-4xl font-bold mb-4">Всегда свежие молочные продукты</h1>
+                <p class="text-lg mb-6">Только качественные товары, за которыми мы всегда следим</p>
+                <a href="#"
+                    class="btn bg-primary hover:bg-green-700 text-white px-6 py-3 rounded-md font-medium transition inline-block">Подробнее</a>
+            </div>
+            <div class="absolute right-8 bottom-0 top-0 flex items-center z-0 opacity-70">
+                <img src="./Rectangle 3.png" alt="Hero Image" class="h-5/6 object-contain">
+            </div>
+        </section>
+
+        <!-- Category Navigation -->
+        <div class="category-nav flex flex-wrap justify-center gap-6 md:gap-8 my-8">
+            <div class="category-item text-center w-32">
+                <div
+                    class="category-icon bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <img src="./artage-io-thumb-16198c8e109d22e6d72d411c890c655a 1.png" alt="Горячие блюда">
+                </div>
+                <p class="font-medium">Горячие блюда</p>
+                <small class="text-gray-600 text-xs">Вкуснейшие блюда из 4 ресторанов</small>
+            </div>
+
+            <div class="category-item text-center w-32">
+                <div
+                    class="category-icon bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <img src="./m_m_PNG33 1.png" alt="Новички">
+                </div>
+                <p class="font-medium">Новички</p>
+                <small class="text-gray-600 text-xs">Новые позиции</small>
+            </div>
+
+            <div class="category-item text-center w-32">
+                <div
+                    class="category-icon bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <img src="./disc 1.png" alt="Акции">
+                </div>
+                <p class="font-medium">Акции</p>
+                <small class="text-gray-600 text-xs">Лучшие цены</small>
+            </div>
+
+            <div class="category-item text-center w-32">
+                <div
+                    class="category-icon bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <img src="./image 5 (1).png" alt="Комплекты">
+                </div>
+                <p class="font-medium">Комплекты</p>
+                <small class="text-gray-600 text-xs">Все в одном</small>
+            </div>
+        </div>
+
+        <!-- Popular Products Section -->
+        <section class="section my-10">
+            <div class="section-header flex justify-between items-center mb-5 pb-2 border-b-2 border-primary">
+                <h2 class="text-2xl font-bold">Популярные товары</h2>
+                <a href="#" class="text-primary hover:underline">Смотреть все</a>
+            </div>
+
+            <div class="product-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+                <!-- Product Cards -->
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <!-- Repeat product cards 7 more times -->
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Products Section -->
+        <section class="section my-10">
+            <div class="section-header flex justify-between items-center mb-5 pb-2 border-b-2 border-primary">
+                <h2 class="text-2xl font-bold">Новинки</h2>
+                <a href="#" class="text-primary hover:underline">Смотреть все</a>
+            </div>
+
+            <div class="product-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotions Section -->
+        <section class="section my-10">
+            <div class="section-header flex justify-between items-center mb-5 pb-2 border-b-2 border-primary">
+                <h2 class="text-2xl font-bold">Акции</h2>
+                <a href="#" class="text-primary hover:underline">Смотреть все</a>
+            </div>
+
+            <div class="product-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <div class="quantity flex justify-center items-center gap-2 mt-2">
+                        <button
+                            class="w-7 h-7 text-base bg-transparent border border-secondary text-secondary rounded-md transition hover:bg-secondary hover:text-white">-</button>
+                        <span>1</span>
+                        <button
+                            class="w-7 h-7 text-base bg-transparent border border-secondary text-secondary rounded-md transition hover:bg-secondary hover:text-white">+</button>
+                    </div>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <button
+                        class="add-to-cart bg-secondary hover:bg-green-600 text-white w-full py-2 rounded-md text-sm transition">В
+                        корзину</button>
+                </div>
+
+                <div
+                    class="product-card bg-white border border-gray-200 p-4 rounded-xl text-center transition shadow-sm hover:shadow-md hover:-translate-y-1">
+                    <img src="./Tushenka.png" alt="Консерва" class="max-w-full h-32 object-contain mx-auto">
+                    <h3 class="text-sm font-medium my-2 h-16 overflow-hidden">Конина тушеная Улан, есть возможность в 2
+                        строки</h3>
+                    <p class="stock text-sm text-green-600 my-1">В наличии: <span class="font-bold">11 шт.</span></p>
+                    <p class="weight text-sm text-gray-600 mb-2">Вес: 130гр</p>
+                    <div class="price my-2">
+                        <span class="old-price text-gray-400 line-through mr-1">28 030 тг.</span>
+                        <span class="new-price text-red-600 font-bold text-base">24 320 тг.</span>
+                    </div>
+                    <div class="quantity flex justify-center items-center gap-2 mt-2">
+                        <button
+                            class="w-7 h-7 text-base bg-transparent border border-secondary text-secondary rounded-md transition hover:bg-secondary hover:text-white">-</button>
+                        <span>1</span>
+                        <button
+                            class="w-7 h-7 text-base bg-transparent border border-secondary text-secondary rounded-md transition hover:bg-secondary hover:text-white">+</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-12 pb-6 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="footer-content grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="footer-column">
+                    <h3
+                        class="text-xl font-medium mb-4 relative pb-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-10 after:h-0.5 after:bg-primary">
+                        О компании</h3>
+                    <ul>
+                        <li class="mb-2"><a href="#" class="text-gray-300 hover:text-primary transition">О компании</a>
+                        </li>
+                        <li class="mb-2"><a href="#"
+                                class="text-gray-300 hover:text-primary transition">Вопрос-Ответ</a></li>
+                        <li class="mb-2"><a href="#" class="text-gray-300 hover:text-primary transition">Новости</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-gray-300 hover:text-primary transition">Контакты</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-gray-300 hover:text-primary transition">Пополнение
+                                баланса</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3
+                        class="text-xl font-medium mb-4 relative pb-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-10 after:h-0.5 after:bg-primary">
+                        Правовая информация</h3>
+                    <ul>
+                        <li class="mb-2"><a href="#" class="text-gray-300 hover:text-primary transition">Политика
+                                конфиденциальности</a></li>
+                        <li class="mb-2"><a href="#" class="text-gray-300 hover:text-primary transition">Публичная
+                                оферта</a></li>
+                        <li class="mb-2"><a href="#" class="text-gray-300 hover:text-primary transition">Условия
+                                возврата</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3
+                        class="text-xl font-medium mb-4 relative pb-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-10 after:h-0.5 after:bg-primary">
+                        Контакты</h3>
+                    <div class="contact-info mt-4">
+                        <p class="mb-1">Бесплатно по Казахстану</p>
+                        <p class="mb-1">8 800 080 50 11</p>
+                        <p>8 727 225 50 11</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright text-center pt-6 border-t border-gray-700 text-gray-400 text-sm">
+                <p class="mb-2">2019 © Convex</p>
+                <div class="flex flex-wrap justify-center gap-4 mb-4">
+                    <a href="#" class="hover:text-primary transition">Политика конфиденциальности</a>
+                    <a href="#" class="hover:text-primary transition">Публичная оферта</a>
+                    <a href="#" class="hover:text-primary transition">Условия возврата</a>
+                </div>
+                <div class="flex justify-center gap-4 mb-4">
+                    <img src="./Group 3.png" alt="Social Media" class="h-8">
+                    <img src="./Group 4.png" alt="Social Media" class="h-8">
+                    <img src="./Twitter.png" alt="Social Media" class="h-8">
+                </div>
+                <div class="flex justify-center">
+                    <img src="./age-limit 1.png" alt="Age Limit" class="h-10">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
